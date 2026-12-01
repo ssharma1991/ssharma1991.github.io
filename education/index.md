@@ -41,7 +41,7 @@ Concentration: Design and Robotics, Minor: Applied Mathematics
     - Path tracing mechanisms with optimum transmission angle are synthesized using Artificial Neural Network.
     - Input features are calculated using Wavelet transformation to capture the temporal path information.
 
-- ### Motion Systhesis of Planar Four-bar Mechanisms \[[PDF]({{ "/assets/ms_projects/4_cpp_4bar_synthesis.pdf" | absolute_url }})\]
+- ### Motion Synthesis of Planar Four-bar Mechanisms \[[PDF]({{ "/assets/ms_projects/4_cpp_4bar_synthesis.pdf" | absolute_url }})\]
     - Solving Five pose Burmester Motion Synthesis Problem using Kinematic Mapping in an interactive OpenGL based environment implementation in C++.
 
 - ### Motion Planning for a Robot with Two Anthropomorphic 6-DOF Arms \[[PDF]({{ "/assets/ms_projects/3_two_armed_robot_manipulator.pdf" | absolute_url }})\]
