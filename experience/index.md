@@ -4,6 +4,24 @@ title: Experience
 heading: Experience
 ---
 
+# Senior Software Engineer (Maps and Navigation) @ [NVIDIA](https://www.nvidia.com/en-us/)
+- Develop contect fusion software that combines perception and map data into bird's eye view of the vehicle surroundings for autonomous driving
+- Improved the performance of the wait-condition fusion module by 25% through profiling and optimization.
+- Build a geofence interface that combines map, route, and operation-domain information for L3 and L4 geofencing.
+- Led release work across the world model context fusion modules delivering two L2++ releases for the Mercedes-Benz program.
+
+<div class="center">
+    <video autoplay loop playsinline muted style="width:52%;">
+        <!--https://www.youtube.com/watch?v=_zAH9TiMPgU-->
+        <source src="../assets/nvidia/nvidia_av_homepage.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <video autoplay loop playsinline muted style="width:46%;">
+        <source src="../assets/nvidia/nvidia_roadnet.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+<br />
 
 # Senior Software Engineer (Maps and Navigation) @ [Lucid Motors](https://lucidmotors.com/)
 - Contributed to Lucid’s [DreamDrive](https://lucidmotors.com/media-room/lucid-motors-announces-lucid-dreamdrive) advanced driver-assistance system(ADAS) for Lucid Air Sedan and Gravity SUV.
