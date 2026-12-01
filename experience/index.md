@@ -5,9 +5,9 @@ heading: Experience
 ---
 
 # Senior Software Engineer (Autonomous Vehicles) @ [NVIDIA](https://www.nvidia.com/en-us/)
-- Develop context fusion software that combines perception and map data to build a bird's eye view of the vehicle's surroundings.
+- Develop context fusion software that combines perception and map data to build a bird's-eye view of the vehicle's surroundings.
 - Improved the performance of the wait-condition fusion module by 25% through profiling and optimization.
-- Built an interface that combines map, route, and operation design domain data for L3 and L4 geofencing.
+- Built an interface that combines map, route, and operational design domain data for L3 and L4 geofencing.
 - Led release work across the world model context fusion modules delivering two L2++ releases for the Mercedes-Benz program.
 
 <div class="center">
@@ -16,7 +16,7 @@ heading: Experience
         <source src="../assets/nvidia/nvidia_av_homepage.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
-    <video autoplay loop playsinline muted style="width:46%;">
+    <video autoplay loop playsinline muted style="width:45.5%;">
         <source src="../assets/nvidia/nvidia_roadnet.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
