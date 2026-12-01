@@ -11,12 +11,12 @@ heading: Experience
 - Led release work across the world model context fusion modules delivering two L2++ releases for the Mercedes-Benz program.
 
 <div class="center">
-    <video autoplay loop playsinline muted style="width:52%;">
+    <video autoplay loop playsinline muted style="width:53%;">
         <!--https://www.youtube.com/watch?v=_zAH9TiMPgU-->
         <source src="../assets/nvidia/nvidia_av_homepage.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
-    <video autoplay loop playsinline muted style="width:45.5%;">
+    <video autoplay loop playsinline muted style="width:46%;">
         <source src="../assets/nvidia/nvidia_roadnet.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
